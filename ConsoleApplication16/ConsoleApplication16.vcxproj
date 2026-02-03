@@ -123,7 +123,13 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="ConsoleApplication16.cpp" />
+    <ClCompile Include="FilmLibrary.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Film.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="film.h" />
+    <ClInclude Include="FilmLibrary.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
